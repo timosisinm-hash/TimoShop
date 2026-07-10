@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TimoShop</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        TimoShop
+    </div>
+
+    <div class="header-icons">
+
+    <button class="icon-btn" onclick="openProfile()">
+    👤 
+</button>
+
+    <button class="icon-btn" onclick="location.href='favorites.html'">
+        ❤️ <span id="favoritesCount">0</span>
+    </button>
+
+    <button class="icon-btn" onclick="location.href='cart.html'">
+        🛒 <span id="cartCount">0</span>
+    </button>
+
+</div>
+    
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1 class="hero-title">
+
+    Продаж
+
+    <span class="used-title">
+
+        Б/У
+
+    </span>
+
+    <br>
+
+    речей
+
+</h1>
+
+        <button class="hero-btn" onclick="scrollToProducts()">
+
+            Переглянути товари →
+
+        </button>
+
+    </div>
+
+</section>
+
+<section class="products" id="products">
+
+    <h2>Товари у наявності</h2>
+
+    <div class="shop-toolbar">
+
+        <div class="category-dropdown">
+
+            <button id="categoryButton"
+                    class="category-btn"
+                    onclick="toggleCategories()">
+
+                ☰ Категорії
+
+            </button>
+
+            <div id="categoryMenu" class="category-menu">
+
+                <button onclick="selectCategory('Усі')">
+                    Усі
+                </button>
+
+                <button onclick="selectCategory('Футболки')">
+                    👕 Футболки
+                </button>
+
+                <button onclick="selectCategory('Худі')">
+                    🧥 Худі
+                </button>
+
+                <button onclick="selectCategory('Штани')">
+                    👖 Штани
+                </button>
+
+                <button onclick="selectCategory('Взуття')">
+                    👟 Взуття
+                </button>
+
+                <button onclick="selectCategory('Аксесуари')">
+                    🎒 Аксесуари
+                </button>
+
+            </div>
+
+        </div>
+
+        <input
+
+            type="text"
+
+            id="searchInput"
+
+            placeholder="🔍 Пошук товарів..."
+
+            onkeyup="searchProducts()">
+
+    </div>
+
+    <div class="product-list">
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 TimoShop. Усі права захищені.</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

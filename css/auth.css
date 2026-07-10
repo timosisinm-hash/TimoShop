@@ -1,0 +1,657 @@
+/* ===========================================
+   TIMOSHOP AUTH
+=========================================== */
+
+:root{
+
+    --black:#111111;
+    --white:#ffffff;
+    --gray:#777777;
+    --border:#e7e7e7;
+    --shadow:0 25px 60px rgba(0,0,0,.15);
+    --radius:25px;
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter",sans-serif;
+
+}
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#f8f8f8,#ececec);
+
+    overflow:hidden;
+
+}
+
+.auth-page{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    padding:40px;
+
+}
+
+.auth-background{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}
+
+.auth-circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(80px);
+
+    animation:float 10s ease-in-out infinite;
+
+}
+
+.circle-1{
+
+    width:350px;
+    height:350px;
+
+    background:#000;
+
+    opacity:.08;
+
+    top:-80px;
+    left:-80px;
+
+}
+
+.circle-2{
+
+    width:280px;
+    height:280px;
+
+    background:#444;
+
+    opacity:.08;
+
+    right:-60px;
+    bottom:-60px;
+
+}
+
+.circle-3{
+
+    width:180px;
+    height:180px;
+
+    background:#999;
+
+    opacity:.12;
+
+    top:45%;
+    left:50%;
+
+}
+/* ===========================================
+   КАРТКА ВХОДУ
+=========================================== */
+
+.auth-card{
+
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+    max-width:470px;
+
+    padding:45px;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.5);
+
+    border-radius:30px;
+
+    box-shadow:var(--shadow);
+
+    animation:showCard .7s ease;
+
+}
+
+.auth-logo{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.auth-logo h1{
+
+    font-size:42px;
+
+    font-weight:800;
+
+    color:#111;
+
+    letter-spacing:1px;
+
+}
+
+.auth-logo p{
+
+    margin-top:10px;
+
+    color:#777;
+
+    font-size:15px;
+
+}
+
+.input-group{
+
+    margin-bottom:22px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    height:56px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:16px;
+
+    background:#fff;
+
+    padding:0 18px;
+
+    font-size:16px;
+
+    transition:.35s;
+
+    box-shadow:0 0 0 2px transparent;
+
+}
+
+.input-group input:focus{
+
+    box-shadow:0 0 0 2px #111;
+
+}
+
+.password-box{
+
+    position:relative;
+
+}
+
+.password-box input{
+
+    padding-right:60px;
+
+}
+
+.password-box button{
+
+    position:absolute;
+
+    top:50%;
+
+    right:15px;
+
+    transform:translateY(-50%);
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.password-box button:hover{
+
+    transform:translateY(-50%) scale(1.15);
+
+}
+/* ===========================================
+   КНОПКИ ТА АНІМАЦІЇ
+=========================================== */
+
+.auth-options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    font-size:14px;
+
+}
+
+.remember-me{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    cursor:pointer;
+
+    color:#555;
+
+}
+
+.forgot-password{
+
+    text-decoration:none;
+
+    color:#111;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.forgot-password:hover{
+
+    color:#555;
+
+}
+
+.auth-btn{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#111;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+.auth-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:#222;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.28);
+
+}
+
+.auth-btn:active{
+
+    transform:scale(.97);
+
+}
+
+.auth-divider{
+
+    text-align:center;
+
+    margin:28px 0;
+
+    color:#999;
+
+    position:relative;
+
+}
+
+.auth-divider::before,
+.auth-divider::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:50%;
+
+    width:40%;
+
+    height:1px;
+
+    background:#ddd;
+
+}
+
+.auth-divider::before{
+
+    left:0;
+
+}
+
+.auth-divider::after{
+
+    right:0;
+
+}
+
+.auth-footer{
+
+    text-align:center;
+
+}
+
+.auth-footer p{
+
+    color:#777;
+
+    margin-bottom:10px;
+
+}
+
+.auth-footer a{
+
+    text-decoration:none;
+
+    color:#111;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+.auth-footer a:hover{
+
+    letter-spacing:1px;
+
+}
+
+.back-home{
+
+    margin-top:30px;
+
+    text-align:center;
+
+}
+
+.back-home a{
+
+    text-decoration:none;
+
+    color:#666;
+
+    transition:.3s;
+
+}
+
+.back-home a:hover{
+
+    color:#111;
+
+}
+
+
+/* ===========================================
+   АНІМАЦІЇ
+=========================================== */
+
+@keyframes showCard{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-35px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ===========================================
+   АДАПТАЦІЯ
+=========================================== */
+
+@media(max-width:600px){
+
+    .auth-card{
+
+        padding:30px 22px;
+
+    }
+
+    .auth-logo h1{
+
+        font-size:34px;
+
+    }
+
+    .auth-options{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        align-items:flex-start;
+
+    }
+
+}
+/* ===========================================
+   PROFILE
+=========================================== */
+
+.profile-box{
+
+    text-align:center;
+
+}
+
+.profile-avatar{
+
+    width:120px;
+    height:120px;
+
+    margin:0 auto 25px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#111,#444);
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:55px;
+
+    color:white;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+}
+
+.profile-box h2{
+
+    font-size:30px;
+
+    margin-bottom:8px;
+
+}
+
+.profile-box p{
+
+    color:#777;
+
+    margin-bottom:35px;
+
+}
+
+.profile-stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+    margin-bottom:35px;
+
+}
+
+.profile-stat{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:22px 10px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.profile-stat:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.profile-stat h3{
+
+    font-size:28px;
+
+    color:#111;
+
+    margin-bottom:8px;
+
+}
+
+.profile-stat p{
+
+    margin:0;
+
+    font-size:14px;
+
+    color:#777;
+
+}
+
+.profile-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.profile-buttons .auth-btn{
+
+    margin:0;
+
+}
+
+.logout-btn{
+
+    background:#d62828;
+
+}
+
+.logout-btn:hover{
+
+    background:#b91c1c;
+
+}

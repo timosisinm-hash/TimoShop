@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адмін панель | TimoShop</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="admin-header">
+
+    <div>
+
+        <h1>TimoShop Admin</h1>
+
+        <p>Керування магазином</p>
+
+    </div>
+
+</div>
+
+<div class="admin-stats">
+
+    <div class="stat-card">
+
+        <h2 id="productsCount">0</h2>
+
+        <span>Товарів</span>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h2 id="ordersCount">0</h2>
+
+        <span>Замовлень</span>
+
+    </div>
+
+</div>
+
+    <form id="productForm">
+
+        <label>Назва товару</label>
+        <input
+            type="text"
+            id="name"
+            placeholder="Наприклад: Футболка Nike"
+            required>
+
+        <label>Ціна</label>
+        <input
+            type="number"
+            id="price"
+            placeholder="799"
+            required>
+
+        <label>Опис</label>
+        <textarea
+            id="description"
+            placeholder="Опишіть товар..."
+            rows="5"></textarea>
+
+            <div id="clothesMeasurements">
+
+    <h3>📏 Заміри для футболок та худі</h3>
+
+    <label>Довжина від плеча</label>
+    <input type="number" id="shoulderLength" placeholder="см">
+
+    <label>Ширина на плечах</label>
+    <input type="number" id="shoulderWidth" placeholder="см">
+
+    <label>Ширина на тулубі</label>
+    <input type="number" id="bodyWidth" placeholder="см">
+
+    <label>Довжина рукава</label>
+    <input type="number" id="sleeveLength" placeholder="см">
+
+</div>
+
+<div id="pantsMeasurements" style="display:none;">
+
+    <h3>👖 Заміри для штанів</h3>
+
+    <label>Довжина</label>
+    <input type="number" id="pantsLength" placeholder="см">
+
+    <label>Ширина на бедрах</label>
+    <input type="number" id="hipsWidth" placeholder="см">
+
+    <label>Ширина знизу (одна нога)</label>
+    <input type="number" id="legWidth" placeholder="см">
+
+</div>
+
+<div id="shoesMeasurements" style="display:none;">
+
+    <h3>👟 Заміри для взуття</h3>
+
+    <label>Довжина устілки</label>
+    <input type="number" id="insoleLength" placeholder="см">
+
+</div>
+
+
+            <label>Категорія</label>
+
+<select id="category">
+
+    <option value="Футболки">👕 Футболки</option>
+
+    <option value="Худі">🧥 Худі</option>
+
+    <option value="Штани">👖 Штани</option>
+
+    <option value="Взуття">👟 Взуття</option>
+
+    <option value="Аксесуари">🎒 Аксесуари</option>
+
+</select>
+
+       <label>Фото 1</label>
+<input type="file" id="image1" accept="image/*">
+
+<label>Фото 2</label>
+<input type="file" id="image2" accept="image/*">
+
+<label>Фото 3</label>
+<input type="file" id="image3" accept="image/*">
+
+<label>Фото 4</label>
+<input type="file" id="image4" accept="image/*">
+
+<label>Фото 5</label>
+<input type="file" id="image5" accept="image/*">
+
+        <button type="submit">
+            Опублікувати товар
+        </button>
+
+    </form>
+
+    <hr style="margin:40px 0;">
+
+    <h2>Усі товари</h2>
+
+    <div id="productList"></div>
+    <hr style="margin:40px 0;">
+
+<h2>📦 Замовлення</h2>
+
+<div id="ordersList">
+
+</div>
+
+</div>
+<script>
+
+if(localStorage.getItem("admin") !== "true"){
+
+    window.location.href="/login.html";
+
+}
+
+</script>
+
+<script src="../js/admin.js"></script>
+

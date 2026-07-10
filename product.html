@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TimoShop</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        TimoShop
+    </div>
+
+    <div class="header-icons">
+
+        <button class="icon-btn" onclick="location.href='favorites.html'">
+            ❤️ <span id="favoritesCount">0</span>
+        </button>
+
+        <button class="icon-btn" onclick="location.href='cart.html'">
+            🛒 <span id="cartCount">0</span>
+        </button>
+
+    </div>
+
+</header>
+
+<main class="product-page">
+
+    <div id="product"></div>
+
+</main>
+
+<script src="js/product.js"></script>
+
+<div id="imageViewer" class="image-viewer">
+
+    <span class="closeViewer" onclick="closeImage()">
+        ✕
+    </span>
+
+    <img id="viewerImage">
+
+</div>
+
+</body>
+</html>

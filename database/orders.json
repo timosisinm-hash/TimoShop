@@ -1,0 +1,131 @@
+[
+    {
+        "id": 1783251913721,
+        "customer": "Микола Тимошишин ",
+        "phone": "+380683643755",
+        "address": "м. Самбір",
+        "products": [
+            {
+                "id": 1783097807812,
+                "name": "hghhn",
+                "price": "7776767",
+                "description": "",
+                "image": "/uploads/1783102481718.JPG",
+                "quantity": 1
+            }
+        ],
+        "total": 7776767,
+        "date": "05.07.2026, 14:45:13"
+    },
+    {
+        "id": 1783262929426,
+        "customer": "Тимошишин Микола",
+        "phone": "+380683643755",
+        "address": "м. Самбір",
+        "products": [
+            {
+                "id": 1783262687279,
+                "name": "Зіп-худі NIKE",
+                "price": "450",
+                "description": "",
+                "category": "Худі",
+                "image": "/uploads/1783262687274.jpg",
+                "quantity": 1
+            },
+            {
+                "id": 1783262809260,
+                "name": "Зіп-худі Versache",
+                "price": "650",
+                "description": "",
+                "category": "Худі",
+                "image": "/uploads/1783262809254.jpg",
+                "quantity": 1
+            }
+        ],
+        "total": 1100,
+        "date": "05.07.2026, 17:48:49"
+    },
+    {
+        "id": 1783264214131,
+        "customer": "Микола",
+        "phone": "+380683643755",
+        "address": "м. Самбір",
+        "products": [
+            {
+                "id": 1783262809260,
+                "name": "Зіп-худі Versache",
+                "price": "650",
+                "description": "",
+                "category": "Худі",
+                "image": "/uploads/1783262809254.jpg",
+                "quantity": 1
+            },
+            {
+                "id": 1783262687279,
+                "name": "Зіп-худі NIKE",
+                "price": "450",
+                "description": "",
+                "category": "Худі",
+                "image": "/uploads/1783262687274.jpg",
+                "quantity": 1
+            }
+        ],
+        "total": 1100,
+        "date": "05.07.2026, 18:10:14"
+    },
+    {
+        "id": 1783357607117,
+        "customer": "Микола",
+        "phone": "+380683643755",
+        "address": "м. Самбір",
+        "products": [
+            {
+                "id": 1783356306844,
+                "name": "Зіп-худі NIKE",
+                "price": "450",
+                "description": "",
+                "category": "Худі",
+                "image": "/uploads/1783356306838.jpg",
+                "quantity": 2
+            }
+        ],
+        "total": 900,
+        "date": "06.07.2026, 20:06:47"
+    },
+    {
+        "id": 1783603642630,
+        "customer": "Микола",
+        "phone": "+380683643755",
+        "address": "м. Самбір",
+        "products": [
+            {
+                "id": 1783356306844,
+                "name": "Зіп-худі NIKE",
+                "price": "450",
+                "description": "",
+                "category": "Худі",
+                "image": "/uploads/1783356306838.jpg",
+                "quantity": 1
+            },
+            {
+                "id": 1783511216311,
+                "name": "Зіп-худі NIKE",
+                "price": "450",
+                "description": "",
+                "category": "Худі",
+                "image": "/uploads/1783511216302.jpg",
+                "shoulderLength": "65",
+                "shoulderWidth": "45",
+                "bodyWidth": "48",
+                "sleeveLength": "55",
+                "pantsLength": "",
+                "hipsWidth": "",
+                "legWidth": "",
+                "insoleLength": "",
+                "quantity": 1
+            }
+        ],
+        "total": 900,
+        "date": "09.07.2026, 16:27:22"
+    }
+]

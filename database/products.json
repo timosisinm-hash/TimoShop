@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1783356306844,
+        "name": "Зіп-худі NIKE",
+        "price": "450",
+        "description": "",
+        "category": "Худі",
+        "image": "/uploads/1783356306838.jpg",
+        "image1": "/uploads/1783531350905.jpg",
+        "image3": "/uploads/1783531350907.jpg",
+        "image4": "/uploads/1783531350911.jpg",
+        "image5": "/uploads/1783531350912.jpg",
+        "shoulderLength": "",
+        "shoulderWidth": "",
+        "bodyWidth": "",
+        "sleeveLength": "",
+        "pantsLength": "",
+        "hipsWidth": "",
+        "legWidth": "",
+        "insoleLength": ""
+    },
+    {
+        "id": 1783372293042,
+        "name": "Зіп-худі Versache",
+        "price": "650",
+        "description": "",
+        "category": "Худі",
+        "image": "/uploads/1783372292991.jpg"
+    },
+    {
+        "id": 1783511216311,
+        "name": "Зіп-худі NIKE",
+        "price": "450",
+        "description": "",
+        "category": "Худі",
+        "image": "/uploads/1783511216302.jpg",
+        "shoulderLength": "65",
+        "shoulderWidth": "45",
+        "bodyWidth": "48",
+        "sleeveLength": "55",
+        "pantsLength": "",
+        "hipsWidth": "",
+        "legWidth": "",
+        "insoleLength": ""
+    }
+]
